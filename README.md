@@ -9,6 +9,7 @@
 
 <p align="center">
   <sub>
+    <a href="https://kelyonn.github.io/darwin/"><b>LIVE DEMO</b></a> &nbsp;·&nbsp;
     <a href="#overview">OVERVIEW</a> &nbsp;·&nbsp;
     <a href="#quick-start">QUICK START</a> &nbsp;·&nbsp;
     <a href="#how-it-works">HOW IT WORKS</a> &nbsp;·&nbsp;
@@ -29,6 +30,10 @@
     <td><sub>SAME SEED</sub><br><b>byte-identical run</b></td>
   </tr>
 </table>
+
+<p align="center">
+  <img src="docs/readme/demo.gif" width="100%" alt="Darwin running live in the browser: a population evolving on screen, generation by generation.">
+</p>
 
 ## Overview
 
