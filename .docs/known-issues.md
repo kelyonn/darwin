@@ -183,8 +183,8 @@ several plates looked stuck:
 
 ## M10 — gait physics is intentionally minimal
 - `gait.ts` uses a single point-mass + one spring leg (stance/flight phases), not a
-  rigid-body/collision engine. This was a deliberate scope decision (see ARCHITECTURE.md
-  and the CLAUDE.md pitfall list: hand-written 2-D physics is a known time sink). It
+  rigid-body/collision engine. This was a deliberate scope decision (see ARCHITECTURE.md:
+  hand-written 2-D physics is a known time sink). It
   produces varied stride length / duty factor behaviours (58 archive cells filled in a
   short run) but is not a general-purpose physics simulator — do not extend it toward
   multi-limb creatures without reconsidering the approach.

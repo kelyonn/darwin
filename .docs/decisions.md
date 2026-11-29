@@ -41,7 +41,7 @@ the dashboard lands (M8), formalise this as a `Runner` yielding
 whose members have an absolute fitness. Competitive co-evolution (PRD §10 Tier 3)
 has two populations whose fitness is *relative* to a co-evolving opponent (the
 Red Queen — RESEARCH.md §2.1); a single-population `step` cannot express it. The
-specs (CLAUDE.md milestone note, RESEARCH.md §4, PRD §11) flag this explicitly.
+specs (RESEARCH.md §4, PRD §11) flag this explicitly.
 **Decision.** `src/search/coevolution.ts` defines a separate `CoevolutionDriver`
 with its own `step(state) → { next, stats }` over `{ predators, prey }`. It does
 **not** implement `SearchStrategy`. It stays representation-blind by taking an

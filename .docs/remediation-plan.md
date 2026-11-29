@@ -411,7 +411,7 @@ Either vendor the woff2 into the bundle or drop to the existing
 
 Do this **last**, and do less of it than feels natural.
 
-2,032 lines of markdown, four checked-in PDFs, plus `CLAUDE.md`, `AGENTS.md`,
+2,032 lines of markdown, four checked-in PDFs, plus
 `TASKS.md`, `CHANGELOG.md`, and `session-log.md` — against ~5,000 lines of
 non-test source, written across 6 days and 56 commits. The process scaffolding is
 heavier than the engineering it tracks, and `.docs/known-issues.md` warns it
