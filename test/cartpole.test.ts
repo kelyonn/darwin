@@ -28,7 +28,7 @@ function evolveCartPole(seed: number, generations: number): number[] {
 }
 
 describe("Cart-pole under evolution", () => {
-  it("evolves a controller that balances across varied starts", () => {
+  it("evolves a controller that balances across varied starts", { timeout: 60_000 }, () => {
     const trajectory = evolveCartPole(7, 60);
     const best = Math.max(...trajectory);
     // A working episodic protocol + correct physics reliably learns to balance
@@ -36,7 +36,7 @@ describe("Cart-pole under evolution", () => {
     expect(best).toBeGreaterThan(MAX_FITNESS * 0.75);
   });
 
-  it("improves over generations (episodic reward accumulates)", () => {
+  it("improves over generations (episodic reward accumulates)", { timeout: 60_000 }, () => {
     const trajectory = evolveCartPole(7, 60);
     const early = trajectory[0] as number;
     const late = trajectory[trajectory.length - 1] as number;

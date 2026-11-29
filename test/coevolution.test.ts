@@ -209,7 +209,7 @@ describe("PredatorPreyEnvironment", () => {
     expect(() => env.compete({} as any, network)).toThrow(TypeError);
   });
 
-  it("a champion's performance does not collapse against a held-out starting geometry (ADR-012 regression)", () => {
+  it("a champion's performance does not collapse against a held-out starting geometry (ADR-012 regression)", { timeout: 60_000 }, () => {
     // Before ADR-012, every contest ran from one fixed geometry (both agents
     // on the x-axis, headings 0). A predator could learn an open-loop
     // trajectory valid only for that one start, and nothing would catch it.

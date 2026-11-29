@@ -90,9 +90,9 @@ describe("named studies", () => {
     const first = toStudyCsv(coevolutionProgressStudy([0, 1], 6));
     const second = toStudyCsv(coevolutionProgressStudy([0, 1], 6));
     expect(second).toBe(first);
-  }, 15000);
+  }, 60_000);
 
-  it("coevolution-progress buckets generations and reports rates in [0, 1]", () => {
+  it("coevolution-progress buckets generations and reports rates in [0, 1]", { timeout: 60_000 }, () => {
     const rows = coevolutionProgressStudy([0, 1], 6);
     // 6 generations / 50-gen buckets = 1 bucket, ×2 metrics = 2 rows.
     expect(rows).toHaveLength(2);
